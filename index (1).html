@@ -1,0 +1,361 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RoseLume – Premium pink rose jewelry crafted for timeless love. Explore trending romantic rings, pendants, earrings, and bracelets.">
+    <meta name="keywords" content="RoseLume, pink rose jewelry, romantic jewelry, luxury jewelry, trending jewelry, rose gold, gifts for her">
+    <meta name="author" content="RoseLume">
+    <title>RoseLume – Where Romance Meets Radiance</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===================== LOADING SCREEN ===================== -->
+    <div id="loader" class="loader">
+        <div class="loader-rose">
+            <svg viewBox="0 0 100 100" class="rose-svg">
+                <circle class="petal p1" cx="50" cy="30" r="18"/>
+                <circle class="petal p2" cx="35" cy="45" r="18"/>
+                <circle class="petal p3" cx="65" cy="45" r="18"/>
+                <circle class="petal p4" cx="40" cy="60" r="16"/>
+                <circle class="petal p5" cx="60" cy="60" r="16"/>
+                <circle class="petal p-center" cx="50" cy="47" r="10"/>
+            </svg>
+            <span class="loader-brand">RoseLume</span>
+        </div>
+    </div>
+
+    <!-- ===================== CURSOR GLOW ===================== -->
+    <div id="cursor-glow" class="cursor-glow"></div>
+
+    <!-- ===================== FLOATING PETALS CANVAS ===================== -->
+    <canvas id="petals-canvas"></canvas>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav id="navbar" class="navbar">
+        <a href="#hero" class="nav-logo">Rose<span>Lume</span></a>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <header id="hero" class="hero">
+        <div class="hero-parallax-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-animate="fade-up">
+            <p class="hero-subtitle">✦ Premium Pink Rose Jewelry ✦</p>
+            <h1 class="hero-title">Where Romance<br>Meets <em>Radiance.</em></h1>
+            <p class="hero-desc">Pink Rose Jewelry Crafted for Timeless Love.</p>
+            <div class="hero-buttons">
+                <a href="#collection" class="btn btn-primary">Shop the Trends</a>
+                <a href="#collection" class="btn btn-secondary">Explore the Collection</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </header>
+
+    <!-- ===================== TRENDING COLLECTION ===================== -->
+    <section id="collection" class="section collection">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <p class="section-tag">✦ Trending Now ✦</p>
+                <h2 class="section-title">The <em>Collection</em></h2>
+                <p class="section-desc">Curated pieces that define modern romance.</p>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card" data-animate="fade-up" data-delay="0">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=600&h=600&fit=crop&q=80" alt="Eternal Bloom Ring" loading="lazy">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Eternal Bloom Ring</h3>
+                        <p class="product-desc">A rose gold ring adorned with blush pink petals, symbolising everlasting devotion.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$1,280</span>
+                            <button class="btn btn-primary btn-sm">View Details</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-animate="fade-up" data-delay="100">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600&h=600&fit=crop&q=80" alt="Parisian Rose Pendant" loading="lazy">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Parisian Rose Pendant</h3>
+                        <p class="product-desc">Delicate rose pendant on a fine chain, inspired by the romance of Parisian evenings.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$960</span>
+                            <button class="btn btn-primary btn-sm">View Details</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-animate="fade-up" data-delay="200">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600&h=600&fit=crop&q=80" alt="Rosé Floral Earrings" loading="lazy">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Rosé Floral Earrings</h3>
+                        <p class="product-desc">Cascading floral drops with pink crystals – the epitome of feminine elegance.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$740</span>
+                            <button class="btn btn-primary btn-sm">View Details</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-animate="fade-up" data-delay="300">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600&h=600&fit=crop&q=80" alt="Minimal Rose Bracelet" loading="lazy">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Minimal Rose Bracelet</h3>
+                        <p class="product-desc">Sleek rose gold chain with dainty rose charms – understated luxury for every day.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$580</span>
+                            <button class="btn btn-primary btn-sm">View Details</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-animate="fade-up" data-delay="100">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=600&h=600&fit=crop&q=80" alt="Velvet Petal Choker" loading="lazy">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Velvet Petal Choker</h3>
+                        <p class="product-desc">Bold choker dripping with pink sapphires – where confidence meets couture.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$1,540</span>
+                            <button class="btn btn-primary btn-sm">View Details</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-animate="fade-up" data-delay="200">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1603561591411-07134e71a2a9?w=600&h=600&fit=crop&q=80" alt="Twilight Rose Studs" loading="lazy">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Twilight Rose Studs</h3>
+                        <p class="product-desc">Tiny rose studs with a deep wine centre stone – subtle drama for day-to-night wear.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$420</span>
+                            <button class="btn btn-primary btn-sm">View Details</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-animate="fade-up" data-delay="0">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1515562141589-67f0d569b6fc?w=600&h=600&fit=crop&q=80" alt="Celestial Bloom Tiara" loading="lazy">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Celestial Bloom Tiara</h3>
+                        <p class="product-desc">A statement tiara with intertwined roses and crystals – own the room.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$2,100</span>
+                            <button class="btn btn-primary btn-sm">View Details</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-animate="fade-up" data-delay="100">
+                    <div class="product-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=600&h=600&fit=crop&q=80" alt="Rosegarden Anklet" loading="lazy">
+                        <div class="product-glow"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Rosegarden Anklet</h3>
+                        <p class="product-desc">Dainty anklet with miniature roses – a whisper of romance with every step.</p>
+                        <div class="product-footer">
+                            <span class="product-price">$340</span>
+                            <button class="btn btn-primary btn-sm">View Details</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section id="about" class="section about">
+        <div class="container about-grid">
+            <div class="about-image" data-animate="fade-right">
+                <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0?w=700&h=900&fit=crop&q=80" alt="RoseLume craftsmanship">
+                <div class="about-image-accent"></div>
+            </div>
+            <div class="about-text" data-animate="fade-left">
+                <p class="section-tag">✦ Our Story ✦</p>
+                <h2 class="section-title">About <em>RoseLume</em></h2>
+                <p class="about-story">
+                    RoseLume was born from the poetry of European romance and the timeless beauty of pink roses. 
+                    Every piece in our collection is a love letter — designed to make hearts flutter and moments unforgettable.
+                </p>
+                <p class="about-story">
+                    We believe romance should be worn, not just spoken. Our master artisans sculpt each jewel from 
+                    the finest rose gold, embedding blush gemstones that glow with quiet confidence and irresistible elegance.
+                </p>
+                <p class="about-story">
+                    From the cobblestone ateliers of Paris to your fingertips — RoseLume is where luxury blooms.
+                </p>
+                <div class="about-stats">
+                    <div class="stat"><span class="stat-number">12K+</span><span class="stat-label">Pieces Sold</span></div>
+                    <div class="stat"><span class="stat-number">48</span><span class="stat-label">Countries</span></div>
+                    <div class="stat"><span class="stat-number">4.9★</span><span class="stat-label">Rating</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <section id="why-us" class="section why-us">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <p class="section-tag">✦ The RoseLume Promise ✦</p>
+                <h2 class="section-title">Why <em>Choose Us</em></h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass-card" data-animate="fade-up" data-delay="0">
+                    <div class="feature-icon"><i data-lucide="gem"></i></div>
+                    <h3>Premium Craftsmanship</h3>
+                    <p>Each piece is hand-finished by master artisans using ethically sourced gemstones and 18k rose gold.</p>
+                </div>
+                <div class="feature-card glass-card" data-animate="fade-up" data-delay="100">
+                    <div class="feature-icon"><i data-lucide="trending-up"></i></div>
+                    <h3>Trending Designs Only</h3>
+                    <p>We curate collections that reflect the very latest in luxury jewelry trends, refreshed every season.</p>
+                </div>
+                <div class="feature-card glass-card" data-animate="fade-up" data-delay="200">
+                    <div class="feature-icon"><i data-lucide="gift"></i></div>
+                    <h3>Luxury Packaging</h3>
+                    <p>Every order arrives in a signature blush-pink velvet box with a handwritten note — gifting perfection.</p>
+                </div>
+                <div class="feature-card glass-card" data-animate="fade-up" data-delay="300">
+                    <div class="feature-icon"><i data-lucide="globe"></i></div>
+                    <h3>Worldwide Shipping</h3>
+                    <p>We deliver romance to 48+ countries with insured, trackable express shipping — free above $500.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== UNLEASH ROMANCE (Anti-Gravity) ===================== -->
+    <section id="anti-gravity" class="section anti-gravity-section">
+        <div class="container" style="text-align:center;">
+            <div class="section-header" data-animate="fade-up">
+                <p class="section-tag">✦ Interactive Experience ✦</p>
+                <h2 class="section-title">Feel the <em>Magic</em></h2>
+                <p class="section-desc">Click the button to unleash a shower of romance.</p>
+            </div>
+            <button id="unleash-btn" class="btn btn-primary btn-glow">Unleash Romance</button>
+            <div id="physics-arena" class="physics-arena"></div>
+        </div>
+    </section>
+
+    <!-- ===================== INSTAGRAM-STYLE GALLERY ===================== -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <p class="section-tag">✦ @RoseLume ✦</p>
+                <h2 class="section-title">The <em>Gallery</em></h2>
+                <p class="section-desc">A visual love letter — follow our journey on Instagram.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item" data-animate="fade-up" data-delay="0">
+                    <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=400&h=400&fit=crop&q=80" alt="RoseLume gallery 1" loading="lazy">
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="50">
+                    <img src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?w=400&h=400&fit=crop&q=80" alt="RoseLume gallery 2" loading="lazy">
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="100">
+                    <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&h=400&fit=crop&q=80" alt="RoseLume gallery 3" loading="lazy">
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="150">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=400&h=400&fit=crop&q=80" alt="RoseLume gallery 4" loading="lazy">
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="200">
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&h=400&fit=crop&q=80" alt="RoseLume gallery 5" loading="lazy">
+                </div>
+                <div class="gallery-item" data-animate="fade-up" data-delay="250">
+                    <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?w=400&h=400&fit=crop&q=80" alt="RoseLume gallery 6" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#hero" class="footer-logo">Rose<span>Lume</span></a>
+                <p>Luxury pink rose jewelry crafted for timeless love. Born from the poetry of European romance.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    <a href="#" aria-label="Pinterest"><i data-lucide="compass"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#collection">Trending Collection</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#why-us">Why RoseLume</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#contact">Shipping & Returns</a></li>
+                    <li><a href="#contact">Size Guide</a></li>
+                    <li><a href="#contact">FAQ</a></li>
+                    <li><a href="#contact">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Join the Romance</h4>
+                <p>Subscribe for exclusive drops, styling tips, and secret offers.</p>
+                <form class="newsletter-form" id="newsletter-form">
+                    <input type="email" placeholder="Your email address" required aria-label="Email address">
+                    <button type="submit" class="btn btn-primary btn-sm">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 RoseLume. All Rights Reserved. Crafted with love.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
